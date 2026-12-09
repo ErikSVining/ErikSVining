@@ -58,7 +58,7 @@ with personal projects in building drones and model rockets.
 ### Concepts
 
 <div class="skill-badges">
-  <img src="https://img.shields.io/badge/Data_Structures-Proficien-2E7D32?style=for-the-badge" alt="Data Structures: Proficient">
+  <img src="https://img.shields.io/badge/Data_Structures-Proficient-2E7D32?style=for-the-badge" alt="Data Structures: Proficient">
   <img src="https://img.shields.io/badge/Algorithms-Proficient-2E7D32?style=for-the-badge" alt="Algorithms: Proficient">
   <img src="https://img.shields.io/badge/OOP-Proficient-1565C0?style=for-the-badge" alt="Object-Oriented Programming: Proficient">
 
@@ -107,6 +107,3 @@ Email: eriksvining@gmail.com
 
 
 [![GitHub Profile](https://shields.io/badge/Github-Profile-blue?logo=github)](https://github.com/ErikSVining)
-
-- GitHub: [your-username](https://github.com/your-username)
-- Email: your.email@example.com
