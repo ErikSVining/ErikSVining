@@ -11,7 +11,7 @@ with personal projects in building drones and model rockets.
 
 ## My Skills
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Static Badge](https://img.shields.io/badge/:badgeContent)
+
 
 
 I am fluent in Java and Python. I work mainly in VS Code and PyCharm when doing any coding work. I also have begun working with CAD software, specifically
