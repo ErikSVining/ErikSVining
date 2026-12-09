@@ -1,1 +1,21 @@
+- category: Languages
+  items:
+    - name: Python
+      color: 3776AB
+      logo: python
+    - name: C++
+      color: 00599C
+      logo: cplusplus
+    - name: JavaScript
+      color: F7DF1E
+      logo: javascript
+      logoColor: black
 
+- category: Tools
+  items:
+    - name: Git
+      color: F05032
+      logo: git
+    - name: Docker
+      color: 2496ED
+      logo: docker
