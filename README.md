@@ -10,6 +10,7 @@ or spacecraft. I currently am branching out and self-studying in the field of dr
 with personal projects in building drones and model rockets.
 
 ## My Skills
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/:badgeContent)
 
 
@@ -53,8 +54,7 @@ Here is my [resume](ErikViningResume.pdf) that has more detail about my work exp
 
 Here are some ways to get in contact with me:
 
-Email: [eriksvining@gmail.com](eriksvining@gmail.com)
-
+Email: eriksvining@gmail.com
 
 [![LinkedIn Profile](https://shields.io/badge/LinkedIn_Profile-blue?logo=linkedin)](https://linkedin/in/eriksvining)
 
